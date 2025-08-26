@@ -1,0 +1,19 @@
+# Airflow core dependencies
+apache-airflow==2.9.1
+
+# Celery and RabbitMQ
+celery[redis]>=5.3.0
+pyamqp>=5.1.0
+
+# Database
+psycopg2-binary>=2.9.0
+
+# Additional utilities
+pendulum>=2.1.0
+pydantic>=2.0.0
+
+# Development dependencies
+pytest>=7.0.0
+black>=23.0.0
+flake8>=6.0.0
+mypy>=1.0.0
